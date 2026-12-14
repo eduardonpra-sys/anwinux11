@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Minecraft Launcher
+Comment=Abre o jogo de blocos (Minetest + MineClone2)
+Exec=minetest
+Icon=anwinux-minecraft
+Terminal=false
+Categories=Game;

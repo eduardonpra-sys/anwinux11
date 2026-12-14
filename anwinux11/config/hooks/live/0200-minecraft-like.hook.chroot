@@ -1,0 +1,15 @@
+#!/bin/bash
+# Baixa o jogo MineClone2 (clone livre de Minecraft) para o Minetest.
+# Se a versao mais recente reclamar da versao do Minetest (Debian 12 traz a 5.6),
+# use um tag mais antigo:  git clone --depth 1 --branch <TAG> ...
+apt-get install -y --no-install-recommends git ca-certificates
+GAMES=/usr/share/games/minetest/games
+mkdir -p "$GAMES"
+if git clone --depth 1 https://git.minetest.land/MineClone2/MineClone2.git "$GAMES/mineclone2"; then
+  rm -rf "$GAMES/mineclone2/.git"
+else
+  echo "AVISO: nao foi possivel baixar o MineClone2; o jogo usara o devtest."
+fi
+apt-get purge -y git
+apt-get autoremove -y
+apt-get clean

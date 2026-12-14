@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Painel Rapido
+Comment=Wi-Fi, som, tela e bateria (estilo Android)
+Exec=anwinux-quicksettings
+Icon=clock
+Terminal=false
+Categories=Settings;

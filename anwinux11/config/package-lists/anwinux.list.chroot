@@ -1,0 +1,19 @@
+# Sistema grafico leve (o N270 tem so 1 GB de RAM)
+xserver-xorg xserver-xorg-input-libinput xserver-xorg-video-intel
+lightdm lightdm-gtk-greeter
+openbox obconf lxappearance lxrandr
+pcmanfm lxterminal feh picom
+dbus-x11 policykit-1 udisks2 gvfs
+# Barra de tarefas (Windows 11) e widgets (Android 16)
+tint2 conky-all yad libnotify-bin libgtk-3-bin
+# Temas e fontes
+arc-theme papirus-icon-theme fonts-roboto fonts-noto-core adwaita-icon-theme
+# Rede, som, firmware (Wi-Fi Atheros do 1002HA)
+network-manager network-manager-gnome wpasupplicant
+firmware-atheros firmware-linux-free
+pulseaudio pavucontrol alsa-utils
+# Apps
+firefox-esr
+minetest
+wine
+zram-tools locales sudo

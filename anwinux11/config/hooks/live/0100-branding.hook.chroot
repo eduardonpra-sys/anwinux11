@@ -1,0 +1,12 @@
+#!/bin/bash
+cat > /etc/os-release <<'EOT'
+PRETTY_NAME="AnWinux 11 (base Debian 12 bookworm)"
+NAME="AnWinux"
+VERSION_ID="11"
+VERSION="11"
+ID=anwinux
+ID_LIKE=debian
+HOME_URL="https://www.debian.org/"
+EOT
+echo "AnWinux 11 \n \l" > /etc/issue
+echo "AnWinux 11" > /etc/issue.net
